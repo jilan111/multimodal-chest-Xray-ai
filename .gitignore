@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# Data and model artifacts
+data/raw/**
+data/processed/**
+data/index/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/index/.gitkeep
+models_cache/
+*.bin
+*.safetensors
+*.pt
+*.faiss
+*.npy
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
